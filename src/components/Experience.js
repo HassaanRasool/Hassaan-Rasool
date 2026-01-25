@@ -19,6 +19,10 @@ const Experience = () => {
     }
   ];
 
+  const startYear = 2021; // Set your actual starting year here
+ const currentYear = new Date().getFullYear();
+ const yearsOfExperience = currentYear - startYear;
+  
   return (
     <section className="py-24 relative overflow-hidden bg-slate-50/50 dark:bg-slate-900/20">
       <div className="max-w-7xl mx-auto px-4 md:px-8 lg:px-12">
@@ -34,7 +38,7 @@ const Experience = () => {
             </div>
             
             <div className="p-8 glass-panel rounded-3xl border-primary/20 bg-primary/5">
-              <div className="text-3xl font-bold text-primary mb-2">2+ Years</div>
+              <div className="text-3xl font-bold text-primary mb-2">{yearsOfExperience}+ Years</div>
               <div className="text-slate-600 dark:text-slate-400 font-medium">Professional Experience</div>
             </div>
           </div>
