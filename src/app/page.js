@@ -1,6 +1,6 @@
 import { Download, Code, Smartphone } from "lucide-react";
 import Image from "next/image";
-import profileImg from "@/public/profile.jpg";
+import profileImg from "../../public/profile.jpg";
 import Link from "next/link";
 import Skils from "@/components/Skills";
 import Experience from "@/components/Experience";
