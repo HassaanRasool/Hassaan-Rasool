@@ -1,5 +1,5 @@
 import { Github, Instagram, Linkedin } from "lucide-react";
-import { SiWhatsapp } from "react-icons/si";
+import { SiWhatsapp, SiFiverr } from "react-icons/si";
 import Link from "next/link";
 
 const socials = [
