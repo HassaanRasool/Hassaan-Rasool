@@ -5,13 +5,13 @@ import Link from "next/link";
 const socials = [
   {
     icon: Instagram,
-    href: "https://instagram.com/mr_mayur_nakum",
+    href: "#",
     label: "Instagram",
     color: "hover:text-pink-500",
   },
   {
     icon: Linkedin,
-    href: "https://linkedin.com/in/mayur-nakum-178777250",
+    href: "https://www.linkedin.com/in/muhammadhassaanrasool",
     label: "LinkedIn",
     color: "hover:text-blue-600",
   },
