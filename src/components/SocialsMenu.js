@@ -22,6 +22,12 @@ const socials = [
     color: "hover:text-gray-800",
   },
   {
+    icon: SiFiverr, // Fiverr Icon
+    href: "https://www.fiverr.com/m_hassaanrasool",
+    label: "Fiverr",
+    color: "hover:text-green-400", // Fiverr's signature green
+  },
+  {
     icon: SiWhatsapp,
     href: "https://wa.me/+923289461014",
     label: "WhatsApp",
